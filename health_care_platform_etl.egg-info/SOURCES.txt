@@ -1,0 +1,16 @@
+pyproject.toml
+health_care_platform_etl.egg-info/PKG-INFO
+health_care_platform_etl.egg-info/SOURCES.txt
+health_care_platform_etl.egg-info/dependency_links.txt
+health_care_platform_etl.egg-info/requires.txt
+health_care_platform_etl.egg-info/top_level.txt
+services/ingestion-worker/app/main.py
+services/ingestion-worker/app/etl/seed_open_food_facts.py
+services/ingestion-worker/app/etl/sync_offline_sqlite.py
+services/ingestion-worker/app/nlp/ingredient_parser.py
+services/ingestion-worker/app/ocr/extractor.py
+services/ingestion-worker/app/ocr/preprocessor.py
+services/ingestion-worker/app/scoring/cosmetic_scorer.py
+services/ingestion-worker/app/scoring/food_scorer.py
+services/ingestion-worker/tests/test_parser.py
+services/ingestion-worker/tests/test_scoring.py

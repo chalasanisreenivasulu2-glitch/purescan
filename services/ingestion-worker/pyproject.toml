@@ -1,0 +1,16 @@
+﻿[project]
+name = "health-scanner-ingestion-worker"
+version = "0.1.0"
+description = "OCR, NLP ingredient parsing, scoring, and Open Food Facts ETL worker"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary]>=3.2.0",
+    "rapidfuzz>=3.9.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["app"]
